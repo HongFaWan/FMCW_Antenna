@@ -91,5 +91,16 @@
     "full_ring_mask_opened": true,
     "connected_to_ground_by": 48
   },
-  "paste_lands": 10
+  "paste_lands": 10,
+  "independent_public_checkout": {
+    "public_source_commit": "8cf4aabf5a786475ca6fa040facafa1ae4528359",
+    "KiCad_version": "10.0.8",
+    "source_board_sha256": "ae643276ec96add193f943d2dfd029f91228d30923828b10f9f967eb83255d41",
+    "drc_violations": 0,
+    "unconnected": 0,
+    "gerber_images_replotted_identically": 11,
+    "drill_programs_replotted_identically": 3,
+    "compared_geometry": "All records matched after excluding generator timestamp headers and normalizing line endings.",
+    "SMA_placement_byte_identical": true
+  }
 }

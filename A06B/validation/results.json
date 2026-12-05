@@ -51,6 +51,33 @@
         "S22_dB": -19.21444054757639,
         "max_complex_disagreement": 4.569739210169715e-13
       }
+    ],
+    "last_two_native_mesh_coupling_at_5p25GHz": {
+      "J1_to_J2": {
+        "previous_magnitude_dB": -39.57631733369239,
+        "last_magnitude_dB": -40.32771452647853,
+        "magnitude_change_dB": -0.7513971927861434,
+        "complex_change_abs": 0.0013346350829277355
+      }
+    },
+    "center_direct_minus_interpolation_max_abs": 7.409051982652858e-16,
+    "offgrid_direct_spots": [
+      {
+        "GHz": 5.031,
+        "S11_dB": -21.666641853617563,
+        "S22_dB": -22.366656317986795,
+        "isolation_dB": 40.55595464864573,
+        "max_complex_disagreement": 0.0006750457515887054,
+        "maximum_diagonal_magnitude_disagreement_dB": 0.021687216462161985
+      },
+      {
+        "GHz": 5.344,
+        "S11_dB": -22.42889602959897,
+        "S22_dB": -16.477531355297707,
+        "isolation_dB": 38.91248354276123,
+        "max_complex_disagreement": 3.1320980444291657e-05,
+        "maximum_diagonal_magnitude_disagreement_dB": 0.001364708246779145
+      }
     ]
   },
   "corner_low": {
@@ -91,7 +118,16 @@
     "isolation": {
       "dB": 39.24917530966384,
       "GHz": 5.5
-    }
+    },
+    "last_two_native_mesh_coupling_at_5p25GHz": {
+      "J1_to_J2": {
+        "previous_magnitude_dB": -43.59188514293741,
+        "last_magnitude_dB": -43.60517744820384,
+        "magnitude_change_dB": -0.013292305266432436,
+        "complex_change_abs": 0.0008280384048924386
+      }
+    },
+    "center_direct_minus_interpolation_max_abs": 9.257639144254436e-16
   },
   "corner_high": {
     "frequency_count": 101,
@@ -131,7 +167,262 @@
     "isolation": {
       "dB": 37.16604232653508,
       "GHz": 5.44
-    }
+    },
+    "last_two_native_mesh_coupling_at_5p25GHz": {
+      "J1_to_J2": {
+        "previous_magnitude_dB": -40.58501921887402,
+        "last_magnitude_dB": -39.04847104970365,
+        "magnitude_change_dB": 1.5365481691703664,
+        "complex_change_abs": 0.0022244037247456765
+      }
+    },
+    "center_direct_minus_interpolation_max_abs": 1.283076348648906e-15
+  },
+  "fixture_120mm": {
+    "frequency_count": 101,
+    "step_MHz": 4.999999999999893,
+    "SMA_ports": [
+      "J1",
+      "J2",
+      "J3",
+      "J4"
+    ],
+    "sha256": "df15b78b1638e9bb4fa3a7fcd8c9fb05c0d18b372a4dce2445e27cba84967b91",
+    "reciprocity_residual": 5.998674030755364e-15,
+    "max_singular_value": 0.15137011317327884,
+    "adaptive_converged": true,
+    "sweep_converged": true,
+    "normal_exit": true,
+    "last_mesh_passes": [
+      [
+        6,
+        302511,
+        0.0218
+      ],
+      [
+        7,
+        367433,
+        0.012699
+      ]
+    ],
+    "reflection": {
+      "J1": {
+        "dB": -19.503301790618835,
+        "GHz": 5.0
+      },
+      "J2": {
+        "dB": -16.644198312810623,
+        "GHz": 5.345
+      },
+      "J3": {
+        "dB": -20.23283630098412,
+        "GHz": 5.0
+      },
+      "J4": {
+        "dB": -16.823392600399586,
+        "GHz": 5.335
+      }
+    },
+    "pair": {
+      "full": {
+        "min_isolation_dB": 35.50583046880058,
+        "worst_path": "J1↔J4",
+        "GHz": 5.5,
+        "paths": {
+          "J1↔J3": {
+            "dB": -37.20165781206508,
+            "GHz": 5.49
+          },
+          "J1↔J4": {
+            "dB": -35.50583046880058,
+            "GHz": 5.5
+          },
+          "J2↔J3": {
+            "dB": -35.5845038973534,
+            "GHz": 5.5
+          },
+          "J2↔J4": {
+            "dB": -38.03559184979819,
+            "GHz": 5.5
+          }
+        },
+        "max_leak_at_24dBm": -11.505830468800582
+      },
+      "rf111_chirp": {
+        "min_isolation_dB": 35.5760697312921,
+        "worst_path": "J1↔J4",
+        "GHz": 5.48,
+        "paths": {
+          "J1↔J3": {
+            "dB": -37.20493644928989,
+            "GHz": 5.48
+          },
+          "J1↔J4": {
+            "dB": -35.5760697312921,
+            "GHz": 5.48
+          },
+          "J2↔J3": {
+            "dB": -35.65016591327484,
+            "GHz": 5.48
+          },
+          "J2↔J4": {
+            "dB": -38.19337865420733,
+            "GHz": 5.48
+          }
+        },
+        "max_leak_at_24dBm": -11.576069731292101
+      }
+    },
+    "last_two_native_mesh_coupling_at_5p25GHz": {
+      "J1_to_J3": {
+        "previous_magnitude_dB": -38.246237346791176,
+        "last_magnitude_dB": -38.416099711500095,
+        "magnitude_change_dB": -0.16986236470891924,
+        "complex_change_abs": 0.00099050135410136
+      },
+      "J1_to_J4": {
+        "previous_magnitude_dB": -36.85028853791942,
+        "last_magnitude_dB": -36.953792603276455,
+        "magnitude_change_dB": -0.10350406535703627,
+        "complex_change_abs": 0.0010244883646333088
+      },
+      "J2_to_J3": {
+        "previous_magnitude_dB": -36.90566673841797,
+        "last_magnitude_dB": -36.98917924641991,
+        "magnitude_change_dB": -0.0835125080019381,
+        "complex_change_abs": 0.0008514471327128103
+      },
+      "J2_to_J4": {
+        "previous_magnitude_dB": -39.79965734899621,
+        "last_magnitude_dB": -40.01916347894392,
+        "magnitude_change_dB": -0.21950612994771035,
+        "complex_change_abs": 0.0008104926613716857
+      }
+    },
+    "center_direct_minus_interpolation_max_abs": 1.0427982522279385e-15
+  },
+  "fixture_120mm_tall": {
+    "frequency_count": 101,
+    "step_MHz": 4.999999999999893,
+    "SMA_ports": [
+      "J1",
+      "J2",
+      "J3",
+      "J4"
+    ],
+    "sha256": "f3d8ad7195aa738adafe7bd79d03919b7e74c210fe959eec0faae0c391fa9fa8",
+    "reciprocity_residual": 6.13941945448426e-15,
+    "max_singular_value": 0.14597819714275165,
+    "adaptive_converged": true,
+    "sweep_converged": true,
+    "normal_exit": true,
+    "last_mesh_passes": [
+      [
+        6,
+        303085,
+        0.017811
+      ],
+      [
+        7,
+        377747,
+        0.011552
+      ]
+    ],
+    "reflection": {
+      "J1": {
+        "dB": -19.52366508322292,
+        "GHz": 5.0
+      },
+      "J2": {
+        "dB": -17.37779353218222,
+        "GHz": 5.345
+      },
+      "J3": {
+        "dB": -19.75925900413524,
+        "GHz": 5.0
+      },
+      "J4": {
+        "dB": -16.91103659447677,
+        "GHz": 5.35
+      }
+    },
+    "pair": {
+      "full": {
+        "min_isolation_dB": 38.19708575827256,
+        "worst_path": "J2↔J3",
+        "GHz": 5.0,
+        "paths": {
+          "J1↔J3": {
+            "dB": -41.26275432586448,
+            "GHz": 5.5
+          },
+          "J1↔J4": {
+            "dB": -38.22097287288065,
+            "GHz": 5.0
+          },
+          "J2↔J3": {
+            "dB": -38.19708575827256,
+            "GHz": 5.0
+          },
+          "J2↔J4": {
+            "dB": -42.591819327067206,
+            "GHz": 5.0
+          }
+        },
+        "max_leak_at_24dBm": -14.197085758272557
+      },
+      "rf111_chirp": {
+        "min_isolation_dB": 38.33668406781091,
+        "worst_path": "J2↔J3",
+        "GHz": 5.02,
+        "paths": {
+          "J1↔J3": {
+            "dB": -41.29271762635459,
+            "GHz": 5.48
+          },
+          "J1↔J4": {
+            "dB": -38.362957947776565,
+            "GHz": 5.02
+          },
+          "J2↔J3": {
+            "dB": -38.33668406781091,
+            "GHz": 5.02
+          },
+          "J2↔J4": {
+            "dB": -42.77279901814176,
+            "GHz": 5.02
+          }
+        },
+        "max_leak_at_24dBm": -14.336684067810907
+      }
+    },
+    "last_two_native_mesh_coupling_at_5p25GHz": {
+      "J1_to_J3": {
+        "previous_magnitude_dB": -42.58332505368445,
+        "last_magnitude_dB": -42.59878415794557,
+        "magnitude_change_dB": -0.015459104261125844,
+        "complex_change_abs": 0.0006297529216604279
+      },
+      "J1_to_J4": {
+        "previous_magnitude_dB": -40.49761044899356,
+        "last_magnitude_dB": -40.52951943675997,
+        "magnitude_change_dB": -0.03190898776640694,
+        "complex_change_abs": 0.0006792930392462925
+      },
+      "J2_to_J3": {
+        "previous_magnitude_dB": -40.45914467002741,
+        "last_magnitude_dB": -40.46097397150065,
+        "magnitude_change_dB": -0.0018293014732364554,
+        "complex_change_abs": 0.000791922082828332
+      },
+      "J2_to_J4": {
+        "previous_magnitude_dB": -44.210018344326144,
+        "last_magnitude_dB": -44.21804242980955,
+        "magnitude_change_dB": -0.00802408548340594,
+        "complex_change_abs": 0.000516197014295088
+      }
+    },
+    "center_direct_minus_interpolation_max_abs": 7.008282842946301e-16
   },
   "radiation_metrics": [
     {

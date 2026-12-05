@@ -8,11 +8,13 @@
 | [一页制板图](fabrication/FMCW_Antenna_A06B_制板图.pdf) · [工艺说明](fabrication/生产说明.md) | 回签板材、压合厚度、盲孔和表面工艺 |
 | [SMA 料单](fabrication/SMA_BOM.csv) · [贴装坐标](fabrication/SMA_placement.csv) | 工厂背面回流焊两只同型号 SMA |
 | [KiCad 工程](kicad/FMCW_Antenna_A06B.kicad_pro) · [PCB](kicad/FMCW_Antenna_A06B.kicad_pcb) | KiCad 10，可编辑图形及本地封装库 |
-| [RF 验证和原始扫频](validation/README.md) | 对照首件 VNA、方向图和制造公差结果 |
+| [RF 验证和原始扫频](validation/README.md) | 对照首件 VNA、方向图和 120 mm 夹具结果 |
 
 **裸板标称 HFSS** 在 501 个频点上的最差 S11 为 -18.44 dB，最差 S22 为 -16.48 dB，最小端口隔离为 37.49 dB。综合标称和两组材料加工角，最接近 −10 dB 限值的反射为 -12.78 dB，三组中最小隔离为 37.17 dB。结果均为仿真。实物性能由焊好 SMA 的首件测量确认。
 
-KiCad 10.0.8 的 DRC 为零违规、零未连接。独立 CAM 回读按实际钻孔跨度连接六层铜图，确认两条 SMA 信号与两个圆贴片各自独立，八个 SMA 地脚共地，并核对了两条微带和正面开窗。 [DRC](verification/KiCad_DRC.json) · [Gerber 连通回读](verification/CAM_readback.json) · [文件校验和](SHA256SUMS.txt)
+120 mm 对照夹具配 160 mm 宽隔板时，两条同极化路径的全带隔离均达到 41.26 dB，满足 +24 dBm 发射时的接收泄漏初筛。任意选择收发极化时，四条跨板路径的最小隔离为 38.20 dB，对应整数发射功率上限 +23 dBm。具体隔板高度和机架复测条件见射频报告。 [120 mm 夹具](validation/README.md)
+
+KiCad 10.0.8 的 DRC 为零违规、零未连接。独立 CAM 回读按实际钻孔跨度连接六层铜图，确认两条 SMA 信号与两个圆贴片各自独立，八个 SMA 地脚共地，并核对了两条微带和正面开窗。用全新克隆的公开工程重新导出，11 张层图及 3 份钻孔的制造记录全部一致，两只 SMA 的坐标文件逐字节一致。 [DRC](verification/KiCad_DRC.json) · [Gerber 连通回读](verification/CAM_readback.json) · [文件校验和](SHA256SUMS.txt)
 
 ## 接线与验收
 
