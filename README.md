@@ -1,10 +1,16 @@
 # FMCW_Antenna
 
+**A06B** 将 5.00–5.50 GHz 双极化天线做在一块六层 PCB 内。工厂背面贴装两只 SMA 即可交付，正面露铜环支持后装铜喇叭。每副天线只需提交一份 Gerber。 [A06B 单板资料](A06B/README.md) · [Gerber 和钻孔](A06B/fabrication/FMCW_Antenna_A06B_Gerber.zip) · [制板图](A06B/fabrication/FMCW_Antenna_A06B_制板图.pdf) · [裸板全波验证](A06B/validation/README.md)
+
+The A06B release is a single laminated PCB with two factory-fitted rear SMA jacks. Both stacked patches and their feeds are printed inside the same board assembly. The copper horn is optional. [Single-board build files](A06B/README.md)
+
+## A04 三板版本 / Earlier three-board design
+
 A04 is a **5.00–5.50 GHz dual-linear-polarized antenna** with orthogonal aperture feeds, two stacked circular patches, and a copper horn that flares from 45 to 65 mm. Each antenna uses three 45 × 45 mm PCBs and two Amphenol RF 132415 Rev B SMA connectors.
 
 这是 A04 双极化天线开源制板包。每套各下单一块馈电板、驱动贴片板和寄生贴片板。建议先按敞开背面装配，两片贴片铜面间距为 5.00 mm。板材厚度以介质芯厚为准。 [中文下单参数](fabrication/下单参数.md)
 
-## Build one antenna
+## Build one A04 antenna
 
 | PCB | KiCad project | Gerber and drill ZIP | Dielectric core |
 |---|---|---|---|
@@ -16,7 +22,7 @@ A04 is a **5.00–5.50 GHz dual-linear-polarized antenna** with orthogonal apert
 2. Cut and fold the copper walls and make the ground tabs and SMA shims. Assemble with a **5.00 mm copper-to-copper gap** between the patches. [Assembly instructions and DXF drawings](mechanical/assembly.md)
 3. Calibrate a 50 Ω two-port VNA at the SMA cable ends. Check both input reflections over the entire band and record J1↔J2 isolation. [VNA procedure and HFSS comparison data](validation/README.md)
 
-## Validation
+## A04 validation
 
 | Open-back configuration | Worst S11 | Worst S22 | Minimum J1↔J2 isolation |
 |---|---:|---:|---:|

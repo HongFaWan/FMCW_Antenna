@@ -1,0 +1,111 @@
+(footprint "SMA_SameSky_18-048"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "J1"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "e9c0be1a-98f7-4c7d-b0ac-86009bf9e623")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Value" "RF-SMA-SMT-ST-F-18-048"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d4b86e78-d155-475c-9bc3-e9ec28fbccba")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "0f91abe4-bf8f-450b-88a3-9ab56ba0d2bf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "aedc7738-8a3f-4e85-a887-98540d9bb076")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -3.85 3.85)
+		(end 3.85 -3.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "56e8127a-3794-4f66-882c-2cc2876e1405")
+	)
+	(fp_rect
+		(start -3.5 3.5)
+		(end 3.5 -3.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "34c306cb-964b-4745-8002-ddb35e365bb9")
+	)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 1.4 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e1e5b522-6165-44c0-a08c-9c7e06a9af6f")
+	)
+	(pad "2" smd circle
+		(at -2.75 -2.75)
+		(size 2.5 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "32948b57-556d-426e-9c1a-c63908bbb4c8")
+	)
+	(pad "2" smd circle
+		(at -2.75 2.75)
+		(size 2.5 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a27a8cb5-a659-4de4-9146-92addc65916e")
+	)
+	(pad "2" smd circle
+		(at 2.75 -2.75)
+		(size 2.5 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a9836839-84cf-498d-b5b2-d0b35c4058d9")
+	)
+	(pad "2" smd circle
+		(at 2.75 2.75)
+		(size 2.5 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bb4594d7-2337-4ebe-8502-b1e7a8a1ec3e")
+	)
+	(embedded_fonts no)
+)

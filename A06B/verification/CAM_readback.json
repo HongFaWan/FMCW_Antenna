@@ -1,0 +1,95 @@
+{
+  "board_outline_centerline_mm": [
+    45,
+    45
+  ],
+  "outline_ink_bounds": [
+    -22.525,
+    -22.525,
+    22.525,
+    22.525
+  ],
+  "feed_ports": [
+    {
+      "id": 1,
+      "missing_area_mm2": 0.007884259503702161,
+      "extra_area_in_0p12mm_mm2": 0.0017476754364335754
+    },
+    {
+      "id": 2,
+      "missing_area_mm2": 0.007746126885202219,
+      "extra_area_in_0p12mm_mm2": 0.001747675436433291
+    }
+  ],
+  "radiating_disks": [
+    {
+      "layer": "In1_Cu",
+      "diam_mm": 16.499502277510004,
+      "target_mm": 16.5
+    },
+    {
+      "layer": "In2_Cu",
+      "diam_mm": 19.699500663718503,
+      "target_mm": 19.7
+    }
+  ],
+  "slots": [
+    {
+      "centroid_mm": [
+        -3.9499999999999984,
+        2.8717499677077903e-16
+      ],
+      "bbox_mm": [
+        -6.1,
+        -6.05,
+        -1.8,
+        6.05
+      ]
+    },
+    {
+      "centroid_mm": [
+        3.950000000000001,
+        -2.1538124757808437e-16
+      ],
+      "bbox_mm": [
+        -2.1,
+        -2.15,
+        10.0,
+        2.15
+      ]
+    }
+  ],
+  "retained_copper_fraction": {
+    "In1_Cu": 0.25701,
+    "In2_Cu": 0.30194,
+    "In3_Cu": 0.15142,
+    "In4_Cu": 0.93479
+  },
+  "drill_hits": {
+    "through_ground": 48,
+    "blind_L5_L6": 8,
+    "npth": 4
+  },
+  "copper_networks_after_drill_spans": {
+    "count": 5,
+    "networks": [
+      "ground shared by all eight SMA ground feet",
+      "J1 signal and printed matching network",
+      "J2 signal and printed matching network",
+      "isolated driven disk",
+      "isolated parasitic disk"
+    ],
+    "verified_ground_feet": 8,
+    "rim_plated_holes_checked_through_all_six_layers": 48,
+    "minimum_copper_annulus_before_etch_tolerance_mm": 0.25,
+    "front_active_window_and_both_feed_mask_openings_verified": true
+  },
+  "exposed_horn_ground_ring": {
+    "outer_width_mm": 44.399,
+    "inner_width_mm": 40.8,
+    "land_width_mm": 1.7995,
+    "full_ring_mask_opened": true,
+    "connected_to_ground_by": 48
+  },
+  "paste_lands": 10
+}

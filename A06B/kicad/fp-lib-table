@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "FMCW_Antenna") (type "KiCad") (uri "${KIPRJMOD}/FMCW_Antenna.pretty") (options "") (descr "")))

@@ -1,0 +1,414 @@
+{
+  "nominal": {
+    "frequency_count": 501,
+    "step_MHz": 1.000000000000334,
+    "SMA_ports": [
+      "J1",
+      "J2"
+    ],
+    "sha256": "c6a29376381fdd62f7b36868a9a73cd7adbb6c0bfcd7c6e12b77dbc82cbf9b29",
+    "reciprocity_residual": 4.338519359105792e-15,
+    "max_singular_value": 0.15111014110402307,
+    "adaptive_converged": true,
+    "sweep_converged": true,
+    "normal_exit": true,
+    "last_mesh_passes": [
+      [
+        6,
+        142595,
+        0.018332
+      ],
+      [
+        7,
+        178873,
+        0.011287
+      ]
+    ],
+    "reflection": {
+      "J1": {
+        "dB": -18.44026631849371,
+        "GHz": 5.0
+      },
+      "J2": {
+        "dB": -16.47804627851872,
+        "GHz": 5.344
+      }
+    },
+    "isolation": {
+      "dB": 37.491775956453,
+      "GHz": 5.5
+    },
+    "discrete_edge": [
+      {
+        "GHz": 5.0,
+        "S11_dB": -18.440266318506584,
+        "S22_dB": -20.582796883350156,
+        "max_complex_disagreement": 3.680229011666627e-13
+      },
+      {
+        "GHz": 5.5,
+        "S11_dB": -26.60260517622007,
+        "S22_dB": -19.21444054757639,
+        "max_complex_disagreement": 4.569739210169715e-13
+      }
+    ]
+  },
+  "corner_low": {
+    "frequency_count": 101,
+    "step_MHz": 4.999999999999893,
+    "SMA_ports": [
+      "J1",
+      "J2"
+    ],
+    "sha256": "69152b5b05046657ee077b739e88b7f579c8fe237eb0c8bcc4484b615c8b3ba8",
+    "reciprocity_residual": 1.792151965946394e-15,
+    "max_singular_value": 0.23164562719883997,
+    "adaptive_converged": true,
+    "sweep_converged": true,
+    "normal_exit": true,
+    "last_mesh_passes": [
+      [
+        7,
+        168874,
+        0.015162
+      ],
+      [
+        8,
+        202455,
+        0.011098
+      ]
+    ],
+    "reflection": {
+      "J1": {
+        "dB": -12.777066050592968,
+        "GHz": 5.0
+      },
+      "J2": {
+        "dB": -13.820459576243048,
+        "GHz": 5.0
+      }
+    },
+    "isolation": {
+      "dB": 39.24917530966384,
+      "GHz": 5.5
+    }
+  },
+  "corner_high": {
+    "frequency_count": 101,
+    "step_MHz": 4.999999999999893,
+    "SMA_ports": [
+      "J1",
+      "J2"
+    ],
+    "sha256": "ea72b67a465cfbe7e79fc64f833394220bfab3f672231da6ec7898de0fa5f965",
+    "reciprocity_residual": 2.530408763477742e-15,
+    "max_singular_value": 0.14824648379055463,
+    "adaptive_converged": true,
+    "sweep_converged": true,
+    "normal_exit": true,
+    "last_mesh_passes": [
+      [
+        6,
+        152443,
+        0.014516
+      ],
+      [
+        7,
+        171736,
+        0.0082856
+      ]
+    ],
+    "reflection": {
+      "J1": {
+        "dB": -19.129175320780295,
+        "GHz": 5.5
+      },
+      "J2": {
+        "dB": -16.634823410910183,
+        "GHz": 5.26
+      }
+    },
+    "isolation": {
+      "dB": 37.16604232653508,
+      "GHz": 5.44
+    }
+  },
+  "radiation_metrics": [
+    {
+      "port": "J1",
+      "freq_ghz": 5.0,
+      "co_polar_axis": "Ludwig-3 X",
+      "peak_total_dbi": 7.21192934105614,
+      "peak_co_dbi": 7.211343366141644,
+      "boresight_co_dbi": 7.211343366141644,
+      "boresight_cross_dbi": -31.504866118509753,
+      "peak_cross_dbi": -6.632961692009035,
+      "peak_cross_forward_dbi": -10.267040053452849,
+      "peak_co_theta_deg": 0.0,
+      "peak_co_phi_deg": 0.0,
+      "xpd_at_peak_db": 38.7162094846514,
+      "xpd_at_boresight_db": 38.7162094846514,
+      "min_xpd_in_forward_co_3db_beam_db": 16.896448555381546,
+      "native_front_to_back_db": 22.435785924278477,
+      "hpbw": {
+        "E": {
+          "peak_angle_deg": 0.0,
+          "lower_deg": -36.24664601162193,
+          "upper_deg": 39.45302707313429,
+          "hpbw_deg": 75.69967308475621,
+          "positive_phi_deg": 0
+        },
+        "H": {
+          "peak_angle_deg": 0.0,
+          "lower_deg": -38.18894740127491,
+          "upper_deg": 37.448659492027986,
+          "hpbw_deg": 75.63760689330289,
+          "positive_phi_deg": 90
+        }
+      },
+      "power_w": {
+        "incident": 1.0,
+        "reflected": 0.014321000771976268,
+        "coupled_to_terminated_port": 9.663497671323096e-05,
+        "accepted_hfss": 0.985582364,
+        "accepted_from_s": 0.9855823642513105,
+        "radiated": 0.901552473,
+        "modeled_loss": 0.08402989125131055
+      },
+      "radiation_efficiency_pct": 91.4741,
+      "total_efficiency_pct": 90.1552473,
+      "total_efficiency_from_sphere_pct": 89.38979962767739,
+      "gain_reconstruction_max_abs_linear_error": 9.90000000022917e-06
+    },
+    {
+      "port": "J2",
+      "freq_ghz": 5.0,
+      "co_polar_axis": "Ludwig-3 Y",
+      "peak_total_dbi": 7.397115495127949,
+      "peak_co_dbi": 7.397099678876957,
+      "boresight_co_dbi": 7.390546797849938,
+      "boresight_cross_dbi": -58.5345958041531,
+      "peak_cross_dbi": -8.863139598670362,
+      "peak_cross_forward_dbi": -8.863139598670362,
+      "peak_co_theta_deg": 2.0,
+      "peak_co_phi_deg": 240.0,
+      "xpd_at_peak_db": 54.990035035111205,
+      "xpd_at_boresight_db": 65.92514260200304,
+      "min_xpd_in_forward_co_3db_beam_db": 15.92838709379953,
+      "native_front_to_back_db": 25.759613940975747,
+      "hpbw": {
+        "H": {
+          "peak_angle_deg": 0.0,
+          "lower_deg": -39.59532848685854,
+          "upper_deg": 36.905008807218124,
+          "hpbw_deg": 76.50033729407667,
+          "positive_phi_deg": 0
+        },
+        "E": {
+          "peak_angle_deg": -2.0,
+          "lower_deg": -38.697033389516946,
+          "upper_deg": 35.99733574215099,
+          "hpbw_deg": 74.69436913166794,
+          "positive_phi_deg": 90
+        }
+      },
+      "power_w": {
+        "incident": 1.0,
+        "reflected": 0.008744204616658174,
+        "coupled_to_terminated_port": 9.663497671323096e-05,
+        "accepted_hfss": 0.99115916,
+        "accepted_from_s": 0.9911591604066287,
+        "radiated": 0.9190013890000001,
+        "modeled_loss": 0.0721577714066286
+      },
+      "radiation_efficiency_pct": 92.7199,
+      "total_efficiency_pct": 91.9001389,
+      "total_efficiency_from_sphere_pct": 91.40618005318855,
+      "gain_reconstruction_max_abs_linear_error": 9.912000000333876e-06
+    },
+    {
+      "port": "J1",
+      "freq_ghz": 5.25,
+      "co_polar_axis": "Ludwig-3 X",
+      "peak_total_dbi": 7.341210642257995,
+      "peak_co_dbi": 7.340713958714885,
+      "boresight_co_dbi": 7.314944832385453,
+      "boresight_cross_dbi": -32.04990137632811,
+      "peak_cross_dbi": -6.179631353077867,
+      "peak_cross_forward_dbi": -7.654295718129994,
+      "peak_co_theta_deg": 4.0,
+      "peak_co_phi_deg": 352.0,
+      "xpd_at_peak_db": 39.45472480332322,
+      "xpd_at_boresight_db": 39.36484620871356,
+      "min_xpd_in_forward_co_3db_beam_db": 15.525100144415372,
+      "native_front_to_back_db": 21.214862311073492,
+      "hpbw": {
+        "E": {
+          "peak_angle_deg": 4.0,
+          "lower_deg": -33.54372743060982,
+          "upper_deg": 41.8904316642448,
+          "hpbw_deg": 75.43415909485462,
+          "positive_phi_deg": 0
+        },
+        "H": {
+          "peak_angle_deg": 0.0,
+          "lower_deg": -38.50807383820869,
+          "upper_deg": 37.503712369408994,
+          "hpbw_deg": 76.01178620761769,
+          "positive_phi_deg": 90
+        }
+      },
+      "power_w": {
+        "incident": 1.0,
+        "reflected": 0.006279572116005989,
+        "coupled_to_terminated_port": 9.245434798767235e-05,
+        "accepted_hfss": 0.993627974,
+        "accepted_from_s": 0.9936279735360064,
+        "radiated": 0.9143977320000001,
+        "modeled_loss": 0.07923024153600633
+      },
+      "radiation_efficiency_pct": 92.0262,
+      "total_efficiency_pct": 91.4397732,
+      "total_efficiency_from_sphere_pct": 91.4733363950058,
+      "gain_reconstruction_max_abs_linear_error": 9.939999999986071e-06
+    },
+    {
+      "port": "J2",
+      "freq_ghz": 5.25,
+      "co_polar_axis": "Ludwig-3 Y",
+      "peak_total_dbi": 7.465049809991976,
+      "peak_co_dbi": 7.464862957060983,
+      "boresight_co_dbi": 7.464862957060983,
+      "boresight_cross_dbi": -36.27237081315034,
+      "peak_cross_dbi": -7.368493817482385,
+      "peak_cross_forward_dbi": -7.569917325278323,
+      "peak_co_theta_deg": 0.0,
+      "peak_co_phi_deg": 0.0,
+      "xpd_at_peak_db": 43.73723377021132,
+      "xpd_at_boresight_db": 43.73723377021132,
+      "min_xpd_in_forward_co_3db_beam_db": 15.276585617798464,
+      "native_front_to_back_db": 24.112210932503046,
+      "hpbw": {
+        "H": {
+          "peak_angle_deg": 0.0,
+          "lower_deg": -40.11982286504907,
+          "upper_deg": 37.37817016278507,
+          "hpbw_deg": 77.49799302783414,
+          "positive_phi_deg": 0
+        },
+        "E": {
+          "peak_angle_deg": 0.0,
+          "lower_deg": -36.61347825495149,
+          "upper_deg": 35.63637055211326,
+          "hpbw_deg": 72.24984880706475,
+          "positive_phi_deg": 90
+        }
+      },
+      "power_w": {
+        "incident": 1.0,
+        "reflected": 0.018701098056872607,
+        "coupled_to_terminated_port": 9.245434798765637e-05,
+        "accepted_hfss": 0.981206448,
+        "accepted_from_s": 0.9812064475951398,
+        "radiated": 0.91112084,
+        "modeled_loss": 0.07008560759513971
+      },
+      "radiation_efficiency_pct": 92.85719999999999,
+      "total_efficiency_pct": 91.11208400000001,
+      "total_efficiency_from_sphere_pct": 91.00183543591943,
+      "gain_reconstruction_max_abs_linear_error": 9.850000000088954e-06
+    },
+    {
+      "port": "J1",
+      "freq_ghz": 5.5,
+      "co_polar_axis": "Ludwig-3 X",
+      "peak_total_dbi": 7.456773865320013,
+      "peak_co_dbi": 7.45644624366781,
+      "boresight_co_dbi": 7.400688491165322,
+      "boresight_cross_dbi": -32.76271030113861,
+      "peak_cross_dbi": -6.021885615239336,
+      "peak_cross_forward_dbi": -7.022176106367421,
+      "peak_co_theta_deg": 4.0,
+      "peak_co_phi_deg": 354.0,
+      "xpd_at_peak_db": 41.20841893663362,
+      "xpd_at_boresight_db": 40.16339879230394,
+      "min_xpd_in_forward_co_3db_beam_db": 15.071166883618769,
+      "native_front_to_back_db": 20.803976212497354,
+      "hpbw": {
+        "E": {
+          "peak_angle_deg": 4.0,
+          "lower_deg": -31.135649773528314,
+          "upper_deg": 42.19907934338052,
+          "hpbw_deg": 73.33472911690883,
+          "positive_phi_deg": 0
+        },
+        "H": {
+          "peak_angle_deg": 0.0,
+          "lower_deg": -38.73214927185265,
+          "upper_deg": 37.53990045385821,
+          "hpbw_deg": 76.27204972571086,
+          "positive_phi_deg": 90
+        }
+      },
+      "power_w": {
+        "incident": 1.0,
+        "reflected": 0.002186449658093808,
+        "coupled_to_terminated_port": 0.00017816500499358433,
+        "accepted_hfss": 0.997635385,
+        "accepted_from_s": 0.9976353853369127,
+        "radiated": 0.8996283100000001,
+        "modeled_loss": 0.09800707533691255
+      },
+      "radiation_efficiency_pct": 90.1761,
+      "total_efficiency_pct": 89.96283100000001,
+      "total_efficiency_from_sphere_pct": 90.40216322348978,
+      "gain_reconstruction_max_abs_linear_error": 9.864999999997792e-06
+    },
+    {
+      "port": "J2",
+      "freq_ghz": 5.5,
+      "co_polar_axis": "Ludwig-3 Y",
+      "peak_total_dbi": 7.6410810503546225,
+      "peak_co_dbi": 7.6406997515470065,
+      "boresight_co_dbi": 7.640699751547007,
+      "boresight_cross_dbi": -32.945348587984306,
+      "peak_cross_dbi": -6.83834580550061,
+      "peak_cross_forward_dbi": -7.151070168222931,
+      "peak_co_theta_deg": 0.0,
+      "peak_co_phi_deg": 0.0,
+      "xpd_at_peak_db": 40.58604833953131,
+      "xpd_at_boresight_db": 40.58604833953132,
+      "min_xpd_in_forward_co_3db_beam_db": 15.058296857597064,
+      "native_front_to_back_db": 25.163069079665355,
+      "hpbw": {
+        "H": {
+          "peak_angle_deg": 0.0,
+          "lower_deg": -39.966383298970214,
+          "upper_deg": 38.39967548755429,
+          "hpbw_deg": 78.3660587865245,
+          "positive_phi_deg": 0
+        },
+        "E": {
+          "peak_angle_deg": 0.0,
+          "lower_deg": -34.70588257784428,
+          "upper_deg": 34.88543060585872,
+          "hpbw_deg": 69.591313183703,
+          "positive_phi_deg": 90
+        }
+      },
+      "power_w": {
+        "incident": 1.0,
+        "reflected": 0.011982734732618308,
+        "coupled_to_terminated_port": 0.00017816500499358433,
+        "accepted_hfss": 0.9878391000000001,
+        "accepted_from_s": 0.9878391002623881,
+        "radiated": 0.909779297,
+        "modeled_loss": 0.07805980326238804
+      },
+      "radiation_efficiency_pct": 92.0979,
+      "total_efficiency_pct": 90.9779297,
+      "total_efficiency_from_sphere_pct": 91.3464492078926,
+      "gain_reconstruction_max_abs_linear_error": 1.0000000000065512e-05
+    }
+  ]
+}
